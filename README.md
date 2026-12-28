@@ -12,13 +12,13 @@
 
 ## 🛠 技术栈
 
-`Java 21` `Spring Boot 3.4` `Spring AI` `PostgreSQL + pgvector` `Redis` `MinIO` `Vue 3` `Docker`
+- **后端**：`Java 21` `Spring Boot 3.4` `Spring AI` `PostgreSQL + pgvector` `Redis` `MinIO` `Docker`
+- **前端**：`Vue 3` `TypeScript` `Vite` `Element Plus` `Pinia` `Tailwind CSS` `ECharts`
 
 ## 📂 更多项目
 
 - **[DeepOpsAgent](https://github.com/Heart-fire/DeepOpsAgent)** — 智能运维多 Agent 平台（RAG 知识库 + 工具调用）
 - **[慧解答题](https://github.com/Heart-fire/AITest-backend)**（[前端](https://github.com/Heart-fire/aitest-frontend)）— AI 答题应用平台，支持检索、在线答题与 AI 评分总结
-- **全栈练习项目**：[一站式商城](https://github.com/Heart-fire/One-Stop-Mall) · [学伴易寻](https://github.com/Heart-fire/partner-bac)（[前端](https://github.com/Heart-fire/partner-fro)）· [智享用户服务中心](https://github.com/Heart-fire/user-center)（[前端](https://github.com/Heart-fire/myapp)）
 
 ## 🔗 联系
 
