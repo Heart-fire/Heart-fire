@@ -1,6 +1,6 @@
 ## Hi, I'm Chase 👋
 
-做过 Java 后端、Vue 前端、数据爬虫与 AI 应用。
+写 Java 后端，也做 Vue 前端、数据爬虫和 AI 应用。
 
 ### 🏡 项目
 
