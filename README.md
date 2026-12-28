@@ -1,4 +1,4 @@
-## 我是 Chase 👋
+## Hi, I'm Chase 👋
 
 做过 Java 后端、Vue 前端、数据爬虫与 AI 应用。
 
